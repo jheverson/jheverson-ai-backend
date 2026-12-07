@@ -1,0 +1,13 @@
+services:
+  api:
+    build:
+      context: .
+    container_name: jheverson-ai-backend
+    restart: unless-stopped
+    environment:
+      PORT: 3333
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "3333:3333"
