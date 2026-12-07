@@ -11,15 +11,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/njheversonai-pixel/jheverson-ai-backend.git"
+    "url": "git+https://github.com/jheverson/jheverson-ai-backend.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/njheversonai-pixel/jheverson-ai-backend/issues"
+    "url": "https://github.com/jheverson/jheverson-ai-backend/issues"
   },
-  "homepage": "https://github.com/njheversonai-pixel/jheverson-ai-backend#readme",
+  "homepage": "https://github.com/jheverson/jheverson-ai-backend#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
